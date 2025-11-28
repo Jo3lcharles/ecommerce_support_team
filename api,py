@@ -1,0 +1,8 @@
+from fastapi import FastAPI
+from main import support_crew
+
+app = FastAPI()
+
+@app.get("/support")
+def get_support_response():
+    return {"response": support_crew.kickoff()}
